@@ -1,0 +1,6 @@
+@MotorControl.Gateway_HostAddress = http://localhost:5093
+
+GET {{MotorControl.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

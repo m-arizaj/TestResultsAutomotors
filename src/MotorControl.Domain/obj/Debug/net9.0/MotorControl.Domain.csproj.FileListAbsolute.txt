@@ -1,0 +1,11 @@
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\bin\Debug\net9.0\MotorControl.Domain.deps.json
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\bin\Debug\net9.0\MotorControl.Domain.dll
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\bin\Debug\net9.0\MotorControl.Domain.pdb
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.AssemblyInfoInputs.cache
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.AssemblyInfo.cs
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.csproj.CoreCompileInputs.cache
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.dll
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\refint\MotorControl.Domain.dll
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\MotorControl.Domain.pdb
+C:\Users\migue\OneDrive - Universidad de los Andes\Escritorio\Jobfinding\TestResultsAutomotors\src\MotorControl.Domain\obj\Debug\net9.0\ref\MotorControl.Domain.dll
